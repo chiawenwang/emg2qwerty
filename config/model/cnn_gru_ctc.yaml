@@ -1,0 +1,16 @@
+# @package _global_
+# CNN+GRU experiment. Keep training setup aligned with GRU hidden_size=384.
+module:
+  _target_: emg2qwerty.cnn_gru_lightning.CNNGRUCTCModule
+  in_features: 528
+  mlp_features: [384]
+  hidden_size: 384
+  num_layers: 2
+  dropout: 0.1
+  conv_kernel_size: 5
+  conv_dropout: 0.0
+
+datamodule:
+  _target_: emg2qwerty.lightning.WindowedEMGDataModule
+  window_length: 8000
+  padding: [1800, 200]

@@ -1,0 +1,14 @@
+- user=single_user
+- model=tds_conv_ctc
+- train=False
+- checkpoint="/content/drive/MyDrive/Courses/ECE247_project/C_experiments/formal_runs/tds_25_20261201_052005_628218_UTC/checkpoints/epoch=34-step=1085.ckpt"
+- decoder=ctc_greedy
+- seed=1501
+- batch_size=32
+- num_workers=2
+- trainer.accelerator=gpu
+- trainer.devices=1
+- ++trainer.limit_val_batches=1.0
+- ++trainer.limit_test_batches=1.0
+- ++trainer.enable_progress_bar=False
+- dataset.root=/content/drive/MyDrive/Courses/ECE247_project/data

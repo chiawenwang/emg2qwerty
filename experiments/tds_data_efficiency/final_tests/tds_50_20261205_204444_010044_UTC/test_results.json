@@ -1,0 +1,23 @@
+{
+  "training_session_pct": 50,
+  "checkpoint": "/content/drive/MyDrive/Courses/ECE247_project/C_experiments/formal_runs/tds_50_20261201_054705_382558_UTC/checkpoints/epoch=39-step=2400.ckpt",
+  "accelerator": "gpu",
+  "val_metrics": [
+    {
+      "val/loss": 1.309146761894226,
+      "val/CER": 46.433319091796875,
+      "val/IER": 32.3216667175293,
+      "val/DER": 0.7089056372642517,
+      "val/SER": 13.40274715423584
+    }
+  ],
+  "test_metrics": [
+    {
+      "test/loss": 1.3334578275680542,
+      "test/CER": 46.89863967895508,
+      "test/IER": 27.5772647857666,
+      "test/DER": 1.0590015649795532,
+      "test/SER": 18.262372970581055
+    }
+  ]
+}
