@@ -5,7 +5,7 @@
 - [A_TDS_Baseline.ipynb](A_TDS_Baseline.ipynb): original single-user TDS training experiment (40 epochs).
 - [A_Error_Analysis.ipynb](A_Error_Analysis.ipynb): full-session inference, CER verification and reference-aligned qualitative error analysis for TDS, GRU and CNN+GRU.
 - [C: Training data efficiency](../experiments/tds_data_efficiency/README.md): 25% and 50% training-session experiments, notebook, sampling manifest and evaluation results.
-- B's GRU and CNN+GRU implementations and model configurations are in `emg2qwerty/` and `config/model/`. The original B training notebook is not yet included.
+- [B_GRU_Architecture_Experiments.ipynb](B_GRU_Architecture_Experiments.ipynb): member B's original executed GRU and CNN+GRU training and testing notebook (public archive with raw text examples omitted). Reproduction log and scalar files: [Part B results](../results/gru_architecture/README.md).
 
 ## Reproduction prerequisites
 

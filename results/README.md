@@ -1,4 +1,10 @@
-# Part A: experiment records
+# Experiment records by group member
+
+## Part B: GRU / CNN+GRU
+
+- [Architecture comparison results](gru_architecture/README.md): archived executed Colab notebook, Hydra training logs for GRU ablations and CNN+GRU, original TensorBoard scalar event files, final test logs, checkpoint provenance, and metric summary. The public archive excludes raw HDF5 recordings and large model checkpoints.
+
+## Part A: experiment records
 
 ## TDS baseline (100% training sessions)
 
