@@ -1,0 +1,12 @@
+{
+  "session": "2021-06-02-1622682789-keystrokes-dca-study@1-0efbe614-9ae6-4131-9192-4398359b4f5f",
+  "git_commit": "fc657b119ea42e4c59fb67e4d842b68c01f1d122",
+  "checkpoints": {
+    "TDS": "/content/drive/MyDrive/Courses/ECE247_project/emg2qwerty/logs/2026-11-23/08-31-09/checkpoints/epoch=39-step=4800.ckpt",
+    "GRU": "/content/drive/MyDrive/Courses/ECE247_project/A_Error_Analysis/checkpoints/gru512.ckpt",
+    "CNN_GRU": "/content/drive/MyDrive/Courses/ECE247_project/A_Error_Analysis/checkpoints/cnn_gru512.ckpt"
+  },
+  "torch": "2.3.0+cu121",
+  "decoder": "CTCGreedyDecoder",
+  "reference_chars": 4627
+}
